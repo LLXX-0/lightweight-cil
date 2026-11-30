@@ -1,0 +1,17 @@
+dataset: mnist
+data_root: data
+method: finetune
+model: smallcnn
+epochs: 5
+batch_size: 64
+lr: 0.01
+momentum: 0.9
+weight_decay: 0.0005
+val_ratio: 0.1
+seed: 42
+buffer_size: 500
+buffer_per_class: 50
+max_tasks: null
+device: auto
+results_dir: results
+logs_dir: logs

@@ -5,17 +5,19 @@ Python 程序设计与实现课程期末项目。研究在固定小内存、无�
 ## 当前状态
 
 - [x] 选题报告
-- [ ] 数据划分与数据管线
-- [ ] 基线：Fine-tuning / EWC / LwF / Experience Replay / DER++
+- [x] 数据划分与数据管线（已实现，待冒烟测试）
+- [x] Fine-tuning / Experience Replay 基线（已实现，待冒烟测试）
+- [ ] EWC / LwF / DER++ 基线
 - [ ] 原型感知的 logit 校准
 - [ ] 主实验、消融与结果分析
 - [ ] 论文与最终打包
 
 ## 环境
 
-- Python 3.12
-- PyTorch（按本机 CUDA 版本安装）
-- 其余依赖见 `requirements.txt`
+- Python 3.12.9
+- PyTorch 2.11.0+cu128、torchvision 0.26.0+cu128
+- CUDA 可用：NVIDIA GeForce RTX 4050 Laptop GPU（6 GB）
+- 其余依赖及精确版本见 `requirements.txt`
 
 ## 数据集
 
@@ -30,11 +32,17 @@ Python 程序设计与实现课程期末项目。研究在固定小内存、无�
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
+pip install -e . --no-deps
 
-python train.py --config configs/split_mnist_finetune.yaml
+# 冒烟测试：Split-MNIST 前两个任务，各 1 epoch
+python train.py --config configs/split_mnist_finetune.yaml --epochs 1 --max-tasks 2
+python train.py --config configs/split_mnist_er.yaml --epochs 1 --max-tasks 2
+
+# 单元测试
+pytest -q
 ```
 
-> 当前为项目骨架，训练入口与配置文件将在后续提交中补充。
+完整实验默认跑 5 个任务；结果写入 `results/`，日志写入 `logs/`。
 
 ## 目录结构
 

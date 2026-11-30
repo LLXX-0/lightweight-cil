@@ -1,0 +1,17 @@
+dataset: cifar10
+data_root: data
+method: er
+model: resnet18
+epochs: 20
+batch_size: 128
+lr: 0.05
+momentum: 0.9
+weight_decay: 0.0005
+val_ratio: 0.1
+seed: 42
+buffer_size: 500
+buffer_per_class: 50
+max_tasks: null
+device: auto
+results_dir: results
+logs_dir: logs

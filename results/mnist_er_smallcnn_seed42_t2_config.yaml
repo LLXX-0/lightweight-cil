@@ -1,0 +1,17 @@
+batch_size: 64
+buffer_per_class: 50
+buffer_size: 500
+data_root: data
+dataset: mnist
+device: auto
+epochs: 1
+logs_dir: logs
+lr: 0.01
+max_tasks: 2
+method: er
+model: smallcnn
+momentum: 0.9
+results_dir: results
+seed: 42
+val_ratio: 0.1
+weight_decay: 0.0005

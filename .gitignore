@@ -16,6 +16,11 @@ checkpoints/
 *.pth
 *.onnx
 
+# Packaging
+*.egg-info/
+build/
+dist/
+
 # Test / IDE caches
 .pytest_cache/
 .idea/
@@ -24,3 +29,5 @@ checkpoints/
 # Logs are small and useful for reproducibility; keep them tracked
 *.log
 !logs/*.log
+# Dependency installation logs are not experiment logs
+logs/pip_install.log
