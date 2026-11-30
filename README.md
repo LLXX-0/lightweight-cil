@@ -5,8 +5,8 @@ Python 程序设计与实现课程期末项目。研究在固定小内存、无�
 ## 当前状态
 
 - [x] 选题报告
-- [x] 数据划分与数据管线（已实现，待冒烟测试）
-- [x] Fine-tuning / Experience Replay 基线（已实现，待冒烟测试）
+- [x] 数据划分与数据管线（pytest 通过）
+- [x] Fine-tuning / Experience Replay 基线（Split-MNIST 冒烟测试通过）
 - [ ] EWC / LwF / DER++ 基线
 - [ ] 原型感知的 logit 校准
 - [ ] 主实验、消融与结果分析
@@ -43,6 +43,15 @@ pytest -q
 ```
 
 完整实验默认跑 5 个任务；结果写入 `results/`，日志写入 `logs/`。
+
+## 初步结果（smoke test）
+
+Split-MNIST 前 2 个任务，各 1 epoch，CPU：
+
+| 方法 | ACC | BWT | Forgetting |
+|---|---|---|---|
+| Fine-tuning | 0.4951 | -0.9986 | 0.9986 |
+| Experience Replay | 0.9797 | -0.0260 | 0.0260 |
 
 ## 目录结构
 
