@@ -1,41 +1,97 @@
-2026-12-11 22:41:56 | INFO | run=mnist_er_smallcnn_seed42 device=cuda
-2026-12-11 22:41:56 | INFO | config={'dataset': 'mnist', 'data_root': 'data', 'method': 'er', 'model': 'smallcnn', 'epochs': 2, 'batch_size': 64, 'lr': 0.01, 'momentum': 0.9, 'weight_decay': 0.0005, 'val_ratio': 0.1, 'seed': 42, 'buffer_size': 500, 'buffer_per_class': 50, 'max_tasks': None, 'device': 'auto', 'results_dir': 'results', 'logs_dir': 'logs'}
-2026-12-11 22:41:56 | INFO | model=smallcnn params=421834
-2026-12-11 22:41:56 | INFO | buffer capacity=500 per_class=50
-2026-12-11 22:41:56 | INFO | task=0 classes=[0, 1] train=11399 val=1266 test=2115
-2026-12-11 22:42:03 | INFO | task=0 epoch=1/2 loss=0.0452 time=7.0s
-2026-12-11 22:42:09 | INFO | task=0 epoch=2/2 loss=0.0056 time=6.3s
-2026-12-11 22:42:09 | INFO | buffer size after task 0: 100
-2026-12-11 22:42:11 | INFO | eval after task 0 on task 0: 1.0000
-2026-12-11 22:42:11 | INFO | task=1 classes=[2, 3] train=10880 val=1209 test=2042
-2026-12-11 22:42:18 | INFO | task=1 epoch=1/2 loss=0.5663 time=7.7s
-2026-12-11 22:42:26 | INFO | task=1 epoch=2/2 loss=0.0938 time=7.7s
-2026-12-11 22:42:26 | INFO | buffer size after task 1: 200
-2026-12-11 22:42:27 | INFO | eval after task 1 on task 0: 0.9395
-2026-12-11 22:42:29 | INFO | eval after task 1 on task 1: 0.9971
-2026-12-11 22:42:29 | INFO | task=2 classes=[4, 5] train=10137 val=1126 test=1874
-2026-12-11 22:42:36 | INFO | task=2 epoch=1/2 loss=0.9700 time=7.4s
-2026-12-11 22:42:43 | INFO | task=2 epoch=2/2 loss=0.4088 time=7.2s
-2026-12-11 22:42:43 | INFO | buffer size after task 2: 300
-2026-12-11 22:42:44 | INFO | eval after task 2 on task 0: 0.9764
-2026-12-11 22:42:46 | INFO | eval after task 2 on task 1: 0.9378
-2026-12-11 22:42:47 | INFO | eval after task 2 on task 2: 0.9995
-2026-12-11 22:42:47 | INFO | task=3 classes=[6, 7] train=10965 val=1218 test=1986
-2026-12-11 22:42:55 | INFO | task=3 epoch=1/2 loss=2.2843 time=7.9s
-2026-12-11 22:43:03 | INFO | task=3 epoch=2/2 loss=1.6716 time=7.9s
-2026-12-11 22:43:03 | INFO | buffer size after task 3: 400
-2026-12-11 22:43:04 | INFO | eval after task 3 on task 0: 0.8842
-2026-12-11 22:43:05 | INFO | eval after task 3 on task 1: 0.8306
-2026-12-11 22:43:06 | INFO | eval after task 3 on task 2: 0.8271
-2026-12-11 22:43:08 | INFO | eval after task 3 on task 3: 0.9945
-2026-12-11 22:43:08 | INFO | task=4 classes=[8, 9] train=10620 val=1180 test=1983
-2026-12-11 22:43:15 | INFO | task=4 epoch=1/2 loss=3.2860 time=7.8s
-2026-12-11 22:43:23 | INFO | task=4 epoch=2/2 loss=2.5288 time=7.5s
-2026-12-11 22:43:23 | INFO | buffer size after task 4: 500
-2026-12-11 22:43:24 | INFO | eval after task 4 on task 0: 0.8652
-2026-12-11 22:43:25 | INFO | eval after task 4 on task 1: 0.7003
-2026-12-11 22:43:26 | INFO | eval after task 4 on task 2: 0.4328
-2026-12-11 22:43:28 | INFO | eval after task 4 on task 3: 0.6057
-2026-12-11 22:43:29 | INFO | eval after task 4 on task 4: 0.9844
-2026-12-11 22:43:29 | INFO | ACC=0.7177 BWT=-0.3467 Forgetting=0.3467
-2026-12-11 22:43:29 | INFO | saved results to results and checkpoint to checkpoints
+2026-12-11 23:03:01 | INFO | run=mnist_er_smallcnn_seed42 device=cuda
+2026-12-11 23:03:01 | INFO | config={'dataset': 'mnist', 'data_root': 'data', 'method': 'er', 'model': 'smallcnn', 'epochs': 5, 'batch_size': 64, 'lr': 0.01, 'momentum': 0.9, 'weight_decay': 0.0005, 'val_ratio': 0.1, 'seed': 42, 'buffer_size': 500, 'buffer_per_class': 50, 'max_tasks': None, 'device': 'auto', 'results_dir': 'results', 'logs_dir': 'logs'}
+2026-12-11 23:03:02 | INFO | model=smallcnn params=421834
+2026-12-11 23:03:02 | INFO | buffer capacity=500 per_class=50
+2026-12-11 23:03:02 | INFO | task=0 classes=[0, 1] train=11399 val=1266 test=2115
+2026-12-11 23:03:04 | INFO | task=0 epoch=1/5 loss=0.0452 time=2.0s
+2026-12-11 23:03:05 | INFO | task=0 epoch=2/5 loss=0.0056 time=1.8s
+2026-12-11 23:03:07 | INFO | task=0 epoch=3/5 loss=0.0054 time=1.6s
+2026-12-11 23:03:08 | INFO | task=0 epoch=4/5 loss=0.0025 time=1.6s
+2026-12-11 23:03:12 | INFO | task=0 epoch=5/5 loss=0.0011 time=3.6s
+2026-12-11 23:03:12 | INFO | buffer size after task 0: 100
+2026-12-11 23:03:12 | INFO | eval after task 0 on task 0: 1.0000
+2026-12-11 23:03:12 | INFO | task=1 classes=[2, 3] train=10880 val=1209 test=2042
+2026-12-11 23:03:15 | INFO | task=1 epoch=1/5 loss=0.5031 time=2.2s
+2026-12-11 23:03:17 | INFO | task=1 epoch=2/5 loss=0.0869 time=2.2s
+2026-12-11 23:03:19 | INFO | task=1 epoch=3/5 loss=0.0555 time=2.5s
+2026-12-11 23:03:22 | INFO | task=1 epoch=4/5 loss=0.0431 time=3.2s
+2026-12-11 23:03:26 | INFO | task=1 epoch=5/5 loss=0.0337 time=3.3s
+2026-12-11 23:03:26 | INFO | buffer size after task 1: 200
+2026-12-11 23:03:26 | INFO | eval after task 1 on task 0: 0.9102
+2026-12-11 23:03:26 | INFO | eval after task 1 on task 1: 0.9985
+2026-12-11 23:03:26 | INFO | task=2 classes=[4, 5] train=10137 val=1126 test=1874
+2026-12-11 23:03:29 | INFO | task=2 epoch=1/5 loss=1.4008 time=3.0s
+2026-12-11 23:03:33 | INFO | task=2 epoch=2/5 loss=0.3894 time=3.2s
+2026-12-11 23:03:37 | INFO | task=2 epoch=3/5 loss=0.2701 time=4.2s
+2026-12-11 23:03:40 | INFO | task=2 epoch=4/5 loss=0.2525 time=3.2s
+2026-12-11 23:03:42 | INFO | task=2 epoch=5/5 loss=0.2196 time=2.4s
+2026-12-11 23:03:42 | INFO | buffer size after task 2: 300
+2026-12-11 23:03:43 | INFO | eval after task 2 on task 0: 0.9608
+2026-12-11 23:03:43 | INFO | eval after task 2 on task 1: 0.9280
+2026-12-11 23:03:43 | INFO | eval after task 2 on task 2: 0.9995
+2026-12-11 23:03:43 | INFO | task=3 classes=[6, 7] train=10965 val=1218 test=1986
+2026-12-11 23:03:45 | INFO | task=3 epoch=1/5 loss=2.0581 time=2.3s
+2026-12-11 23:03:47 | INFO | task=3 epoch=2/5 loss=1.0411 time=2.1s
+2026-12-11 23:03:51 | INFO | task=3 epoch=3/5 loss=0.7865 time=3.2s
+2026-12-11 23:03:53 | INFO | task=3 epoch=4/5 loss=0.7443 time=2.2s
+2026-12-11 23:03:55 | INFO | task=3 epoch=5/5 loss=0.6799 time=2.3s
+2026-12-11 23:03:55 | INFO | buffer size after task 3: 400
+2026-12-11 23:03:55 | INFO | eval after task 3 on task 0: 0.9546
+2026-12-11 23:03:56 | INFO | eval after task 3 on task 1: 0.9070
+2026-12-11 23:03:56 | INFO | eval after task 3 on task 2: 0.8308
+2026-12-11 23:03:56 | INFO | eval after task 3 on task 3: 0.9990
+2026-12-11 23:03:56 | INFO | task=4 classes=[8, 9] train=10620 val=1180 test=1983
+2026-12-11 23:03:58 | INFO | task=4 epoch=1/5 loss=3.1500 time=2.2s
+2026-12-11 23:04:01 | INFO | task=4 epoch=2/5 loss=1.9042 time=2.2s
+2026-12-11 23:04:03 | INFO | task=4 epoch=3/5 loss=1.6168 time=2.0s
+2026-12-11 23:04:06 | INFO | task=4 epoch=4/5 loss=1.2531 time=3.1s
+2026-12-11 23:04:08 | INFO | task=4 epoch=5/5 loss=1.1346 time=2.1s
+2026-12-11 23:04:08 | INFO | buffer size after task 4: 500
+2026-12-11 23:04:08 | INFO | eval after task 4 on task 0: 0.9324
+2026-12-11 23:04:08 | INFO | eval after task 4 on task 1: 0.8648
+2026-12-11 23:04:09 | INFO | eval after task 4 on task 2: 0.8426
+2026-12-11 23:04:09 | INFO | eval after task 4 on task 3: 0.7709
+2026-12-11 23:04:09 | INFO | eval after task 4 on task 4: 0.9854
+2026-12-11 23:04:09 | INFO | ACC=0.8792 BWT=-0.1466 Forgetting=0.1466
+2026-12-11 23:04:09 | INFO | saved results to results and checkpoint to checkpoints
+2026-12-11 23:23:33 | INFO | run=mnist_er_smallcnn_seed42 device=cuda
+2026-12-11 23:23:33 | INFO | config={'dataset': 'mnist', 'data_root': 'data', 'method': 'er', 'model': 'smallcnn', 'epochs': 2, 'batch_size': 64, 'lr': 0.01, 'momentum': 0.9, 'weight_decay': 0.0005, 'val_ratio': 0.1, 'seed': 42, 'buffer_size': 500, 'buffer_per_class': 50, 'max_tasks': None, 'device': 'auto', 'results_dir': 'results', 'logs_dir': 'logs'}
+2026-12-11 23:23:33 | INFO | model=smallcnn params=421834
+2026-12-11 23:23:33 | INFO | buffer capacity=500 per_class=50
+2026-12-11 23:23:33 | INFO | task=0 classes=[0, 1] train=11399 val=1266 test=2115
+2026-12-11 23:23:41 | INFO | task=0 epoch=1/2 loss=0.0452 time=7.5s
+2026-12-11 23:23:47 | INFO | task=0 epoch=2/2 loss=0.0056 time=6.4s
+2026-12-11 23:23:47 | INFO | buffer size after task 0: 100
+2026-12-11 23:23:49 | INFO | eval after task 0 on task 0: 1.0000
+2026-12-11 23:23:49 | INFO | task=1 classes=[2, 3] train=10880 val=1209 test=2042
+2026-12-11 23:23:56 | INFO | task=1 epoch=1/2 loss=0.5663 time=7.9s
+2026-12-11 23:24:04 | INFO | task=1 epoch=2/2 loss=0.0938 time=7.7s
+2026-12-11 23:24:04 | INFO | buffer size after task 1: 200
+2026-12-11 23:24:06 | INFO | eval after task 1 on task 0: 0.9395
+2026-12-11 23:24:07 | INFO | eval after task 1 on task 1: 0.9971
+2026-12-11 23:24:07 | INFO | task=2 classes=[4, 5] train=10137 val=1126 test=1874
+2026-12-11 23:24:14 | INFO | task=2 epoch=1/2 loss=0.9700 time=7.4s
+2026-12-11 23:24:21 | INFO | task=2 epoch=2/2 loss=0.4088 time=7.3s
+2026-12-11 23:24:22 | INFO | buffer size after task 2: 300
+2026-12-11 23:24:23 | INFO | eval after task 2 on task 0: 0.9764
+2026-12-11 23:24:24 | INFO | eval after task 2 on task 1: 0.9378
+2026-12-11 23:24:25 | INFO | eval after task 2 on task 2: 0.9995
+2026-12-11 23:24:25 | INFO | task=3 classes=[6, 7] train=10965 val=1218 test=1986
+2026-12-11 23:24:33 | INFO | task=3 epoch=1/2 loss=2.2843 time=8.0s
+2026-12-11 23:24:41 | INFO | task=3 epoch=2/2 loss=1.6716 time=7.9s
+2026-12-11 23:24:41 | INFO | buffer size after task 3: 400
+2026-12-11 23:24:42 | INFO | eval after task 3 on task 0: 0.8842
+2026-12-11 23:24:44 | INFO | eval after task 3 on task 1: 0.8306
+2026-12-11 23:24:45 | INFO | eval after task 3 on task 2: 0.8271
+2026-12-11 23:24:46 | INFO | eval after task 3 on task 3: 0.9945
+2026-12-11 23:24:46 | INFO | task=4 classes=[8, 9] train=10620 val=1180 test=1983
+2026-12-11 23:24:54 | INFO | task=4 epoch=1/2 loss=3.2860 time=7.8s
+2026-12-11 23:25:01 | INFO | task=4 epoch=2/2 loss=2.5288 time=7.7s
+2026-12-11 23:25:01 | INFO | buffer size after task 4: 500
+2026-12-11 23:25:03 | INFO | eval after task 4 on task 0: 0.8652
+2026-12-11 23:25:04 | INFO | eval after task 4 on task 1: 0.7003
+2026-12-11 23:25:05 | INFO | eval after task 4 on task 2: 0.4328
+2026-12-11 23:25:06 | INFO | eval after task 4 on task 3: 0.6057
+2026-12-11 23:25:08 | INFO | eval after task 4 on task 4: 0.9844
+2026-12-11 23:25:08 | INFO | ACC=0.7177 BWT=-0.3467 Forgetting=0.3467
+2026-12-11 23:25:08 | INFO | saved results to results and checkpoint to checkpoints
