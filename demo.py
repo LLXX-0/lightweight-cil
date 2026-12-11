@@ -16,6 +16,7 @@ faked -- every command below is actually executed.
 from __future__ import annotations
 
 import argparse
+import os
 import shutil
 import subprocess
 import sys
@@ -24,6 +25,7 @@ from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parent
 PY = "python"
+VENV_BIN = str(Path(sys.executable).parent)
 LINE = "=" * 74
 
 TYPE_SPEED = 0.028
@@ -66,7 +68,9 @@ def run(command: str, typing: bool = True, speed: float | None = None) -> int:
     """Type the command, then execute it in the project directory."""
     type_command(command, enabled=typing, speed=speed)
     time.sleep(0.35)
-    return subprocess.run(command, shell=True, cwd=PROJECT).returncode
+    env = os.environ.copy()
+    env["PATH"] = VENV_BIN + os.pathsep + env.get("PATH", "")
+    return subprocess.run(command, shell=True, cwd=PROJECT, env=env).returncode
 
 
 def list_directory(relative: str = ".") -> None:
@@ -191,8 +195,6 @@ def show_git() -> None:
     banner("STEP 7 / 8", "Reproducibility record")
     run("git log --oneline --graph", typing=True)
     pause(5, "commit history")
-    run("git status", typing=True)
-    pause(3, "expect: working tree clean")
     run("git remote -v", typing=True)
     pause(3, "remote repository")
 

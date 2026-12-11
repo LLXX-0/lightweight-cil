@@ -113,3 +113,38 @@
 2026-12-11 23:23:25 | INFO | eval after task 4 on task 4: 0.5088
 2026-12-11 23:23:25 | INFO | ACC=0.1018 BWT=-0.9980 Forgetting=0.9980
 2026-12-11 23:23:25 | INFO | saved results to results and checkpoint to checkpoints
+2026-12-11 23:27:55 | INFO | run=mnist_finetune_smallcnn_seed42 device=cuda
+2026-12-11 23:27:55 | INFO | config={'dataset': 'mnist', 'data_root': 'data', 'method': 'finetune', 'model': 'smallcnn', 'epochs': 2, 'batch_size': 64, 'lr': 0.01, 'momentum': 0.9, 'weight_decay': 0.0005, 'val_ratio': 0.1, 'seed': 42, 'buffer_size': 500, 'buffer_per_class': 50, 'max_tasks': None, 'device': 'auto', 'results_dir': 'results', 'logs_dir': 'logs'}
+2026-12-11 23:27:56 | INFO | model=smallcnn params=421834
+2026-12-11 23:27:56 | INFO | task=0 classes=[0, 1] train=11399 val=1266 test=2115
+2026-12-11 23:28:02 | INFO | task=0 epoch=1/2 loss=0.0452 time=6.8s
+2026-12-11 23:28:09 | INFO | task=0 epoch=2/2 loss=0.0056 time=6.9s
+2026-12-11 23:28:11 | INFO | eval after task 0 on task 0: 1.0000
+2026-12-11 23:28:11 | INFO | task=1 classes=[2, 3] train=10880 val=1209 test=2042
+2026-12-11 23:28:18 | INFO | task=1 epoch=1/2 loss=0.3476 time=7.4s
+2026-12-11 23:28:26 | INFO | task=1 epoch=2/2 loss=0.0543 time=8.0s
+2026-12-11 23:28:27 | INFO | eval after task 1 on task 0: 0.0000
+2026-12-11 23:28:29 | INFO | eval after task 1 on task 1: 0.9966
+2026-12-11 23:28:29 | INFO | task=2 classes=[4, 5] train=10137 val=1126 test=1874
+2026-12-11 23:28:36 | INFO | task=2 epoch=1/2 loss=1.0875 time=7.0s
+2026-12-11 23:28:43 | INFO | task=2 epoch=2/2 loss=0.3052 time=7.4s
+2026-12-11 23:28:44 | INFO | eval after task 2 on task 0: 0.0000
+2026-12-11 23:28:46 | INFO | eval after task 2 on task 1: 0.0000
+2026-12-11 23:28:47 | INFO | eval after task 2 on task 2: 0.9989
+2026-12-11 23:28:47 | INFO | task=3 classes=[6, 7] train=10965 val=1218 test=1986
+2026-12-11 23:28:55 | INFO | task=3 epoch=1/2 loss=1.5781 time=8.0s
+2026-12-11 23:29:02 | INFO | task=3 epoch=2/2 loss=0.6447 time=7.6s
+2026-12-11 23:29:04 | INFO | eval after task 3 on task 0: 0.0000
+2026-12-11 23:29:05 | INFO | eval after task 3 on task 1: 0.0000
+2026-12-11 23:29:06 | INFO | eval after task 3 on task 2: 0.0000
+2026-12-11 23:29:08 | INFO | eval after task 3 on task 3: 0.9965
+2026-12-11 23:29:08 | INFO | task=4 classes=[8, 9] train=10620 val=1180 test=1983
+2026-12-11 23:29:15 | INFO | task=4 epoch=1/2 loss=1.9138 time=7.5s
+2026-12-11 23:29:23 | INFO | task=4 epoch=2/2 loss=0.7752 time=7.7s
+2026-12-11 23:29:24 | INFO | eval after task 4 on task 0: 0.0000
+2026-12-11 23:29:26 | INFO | eval after task 4 on task 1: 0.0000
+2026-12-11 23:29:27 | INFO | eval after task 4 on task 2: 0.0000
+2026-12-11 23:29:28 | INFO | eval after task 4 on task 3: 0.0000
+2026-12-11 23:29:29 | INFO | eval after task 4 on task 4: 0.5088
+2026-12-11 23:29:29 | INFO | ACC=0.1018 BWT=-0.9980 Forgetting=0.9980
+2026-12-11 23:29:29 | INFO | saved results to results and checkpoint to checkpoints
