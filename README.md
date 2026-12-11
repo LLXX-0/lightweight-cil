@@ -44,14 +44,12 @@ pytest -q
 
 完整实验默认跑 5 个任务；结果写入 `results/`，日志写入 `logs/`。
 
-## 初步结果（smoke test）
-
-Split-MNIST 前 2 个任务，各 1 epoch，CPU：
+## 初步结果（Split-MNIST，5 任务，各 2 epochs，单种子）
 
 | 方法 | ACC | BWT | Forgetting |
 |---|---|---|---|
-| Fine-tuning | 0.4951 | -0.9986 | 0.9986 |
-| Experience Replay | 0.9797 | -0.0260 | 0.0260 |
+| Fine-tuning | 0.1018 | -0.9980 | 0.9980 |
+| Experience Replay（缓冲 500） | 0.7177 | -0.3467 | 0.3467 |
 
 ## 目录结构
 
